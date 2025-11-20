@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width= , initial-scale=1.0">
+    <title>PAGINA DE ANGEL</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <script src="https://js.stripe.com/v3/"></script>
+
+</head>
+
+<body>
+
+    
+  <header class="header">
+    <div class="menu container">
+       <img src="images/images/LOGO.jpg" alt="error al cargar">
+       <a href="#" class="logo">PCBUILD</a>
+      <input type="checkbox" id="menu"/>
+      <label for="menu"><img src="images/images/menu.png" class="menu-icono" alt=""></label>
+      <nav class="navbar">
+          <ul>
+           <li><a href="#">Inicio</a></li>
+           <li><a href="#">Servicios</a></li>
+           <li><a href="#">Productos</a></li>
+           <li><a href="#">Contacto</a></li>
+           <li> <a href="index2.html">👤INICIAR SESION</a></li>
+          </ul>
+      </nav>
+        <div>
+          <ul>
+           
+             <li class="submenu">
+                 
+                  <img src="images/images/car.svg" id="img-carrito" alt="">
+                
+                  
+
+                  <div id="carrito">
+                     <button id="cerrar-carrito" class="cerrar-btn">×</button>
+                         <table id="lista-carrito">
+                            <thead>
+                                <tr>
+                                     <th>Imagen</th>
+                                     <th>Nombre</th>
+                                     <th>precio</th>
+                                     <th></th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                         </table>
+                         <a href="#" id="vaciar-carrito" class="btn-3">Vaciar Carrito</a>
+                         <a href="#" id="btn-pagar" class="btn-3">Ir a Pagar</a>
+
+                        </div>
+             </li>
+          </ul>
+        </div>
+    </div>
+
+  <a href="https://web.whatsapp.com" class="whatsapp-button" target="_blank">
+    <img src="images/images/whatsapp.svg" alt="WhatsApp" />
+</a>
+
+    <div class="header-content container">
+        <div class="swiper mySwiper-1">
+           <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="header-info">
+                     <div class="header-txt">
+                           <h1>COMPUTADORA GAMER</h1>
+                            <div class="prices">
+                                  <p class="price-1">$799</p>
+                                  <p class="price-2">$599</p>
+                            </div>
+                            <a href="#" class="btn-1">Informacion</a>
+                     </div>
+                     <div class="header-img">
+                      <img src="images/images/pc.jpg" alt="erro capa 8">
+                  </div>
+                </div>
+                </div>
+              <div class="swiper-slide">
+                <div class="header-info">
+                    <div class="header-txt">
+                          <h1>Audifonos premium - verion 1</h1>
+                           <div class="prices">
+                                 <p class="price-1">$199</p>
+                                 <p class="price-2">$150</p>
+                           </div>
+                           <a href="#" class="btn-1">Informacion</a>
+                    </div>
+                    <div class="header-img">
+                      <img src="images/images/bg2.png" alt="">
+                  </div>
+               </div>
+               
+              </div>
+              <div class="swiper-slide">
+                <div class="header-info">
+                    <div class="header-txt">
+                          <h1>Audifonos premium - verion 1</h1>
+                           <div class="prices">
+                                 <p class="price-1">$199</p>
+                                 <p class="price-2">$150</p>
+                           </div>
+                           <a href="#" class="btn-1">Informacion</a>
+                    </div>
+                    <div class="header-img">
+                      <img src="images/images/bg3.png" alt="">
+                  </div>
+               </div>
+               
+              </div>
+            </div>
+             <div class="swiper-button-next"></div>
+             <div class="swiper-button-prev"></div>
+             <div class="swiper-pagination"></div>
+          </div>
+       </div>
+
+  </header>
+
+   <hr>
+
+   <section class="promos container" id="lista-1">
+    <h2>Promociones</h2>
+   <div class="categories">
+      <div class="categorie">
+          <div class="categorie-1">
+              <h3>Promo 1</h3>
+              <div class="prices">
+                  <p class="price-1">$199</p>
+                  <p class="precio">$150</p>
+              </div>
+                 <a href="#" class="agregar-carrito btn-3" data-id="1">Agregar al carrito</a>
+          </div>
+           <div class="categorie-img">
+              <img src="images/images/pc.jpg" alt="">
+           </div>
+      </div>
+      <div class="categorie">
+        <div class="categorie-1">
+            <h3>Promo 2</h3>
+            <div class="prices">
+                <p class="price-1">$199</p>
+                <p class="precio">$150</p>
+            </div>
+               <a href="#" class="agregar-carrito btn-3" data-id="2">Agregar al carrito</a>
+        </div>
+         <div class="categorie-img">
+            <img src="images/images/pc.jpg" alt="">
+         </div>
+    </div>
+    <div class="categorie">
+       <div class="categorie-1">
+            <h3>Promo 3</h3>
+            <div class="prices">
+                <p class="price-1">$199</p>
+                <p class="precio">$150</p>
+            </div>
+               <a href="#" class="agregar-carrito btn-3" data-id="3">Agregar al carrito</a>
+        </div>
+         <div class="categorie-img">
+            <img src="images/images/pc.jpg" alt="">
+         </div>
+    </div>
+    <div class="categorie">
+        <div class="categorie-1">
+            <h3>Promo 4</h3>
+            <div class="prices">
+                <p class="price-1">$199</p>
+                <p class="precio">$150</p>
+            </div>
+               <a href="#" class="agregar-carrito btn-3" data-id="4">Agregar al carrito</a>
+        </div>
+         <div class="categorie-img">
+            <img src="images/images/pc.jpg" alt="">
+         </div>
+
+    </div>
+   </div>
+
+   </section>
+
+
+   <hr>
+
+
+    <section class="products container" id="lista-2">
+        <h2>Nuevos Productos</h2> 
+      <div class="swiper mySwiper-2">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+             <div class="product">
+                 <img src="images/images/ph1.png" alt="">
+                 <div class="product-txt">
+                    <h3>Elisyum</h3>
+                    <p>Calidad premium</p>
+                    <p class="precio">$200</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="5">Agregar al carrito</a>
+                 </div>
+             </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product">
+                <img src="images/images/ph2.png" alt="">
+                <div class="product-txt">
+                   <h3>Elisyum</h3>
+                   <p>Calidad premium</p>
+                   <p class="precio">$200</p>
+                   <a href="#" class="agregar-carrito btn-3" data-id="6">Agregar al carrito</a>
+                </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product">
+                <img src="images/images/ph3.png" alt="">
+                <div class="product-txt">
+                   <h3>Elisyum</h3>
+                   <p>Calidad premium</p>
+                   <p class="precio">$200</p>
+                   <a href="#" class="agregar-carrito btn-3" data-id="7">Agregar al carrito</a>
+                </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product">
+                <img src="images/images/ph4.png" alt="">
+                <div class="product-txt">
+                   <h3>Elisyum</h3>
+                   <p>Calidad premium</p>
+                   <p class="precio">$200</p>
+                   <a href="#" class="agregar-carrito btn-3" data-id="8">Agregar al carrito</a>
+                </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+
+    </section>
+
+      <hr>
+
+       <section class="products container" id="lista-2">
+        <h2>Productos</h2> 
+      <div class="swiper mySwiper-2">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+             <div class="product">
+                 <img src="images/images/ph1.png" alt="">
+                 <div class="product-txt">
+                    <h3>Elisyum</h3>
+                    <p>Calidad premium</p>
+                    <p class="precio">$200</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="9">Agregar al carrito</a>
+                 </div>
+             </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product">
+                <img src="images/images/ph2.png" alt="">
+                <div class="product-txt">
+                   <h3>Elisyum</h3>
+                   <p>Calidad premium</p>
+                   <p class="precio">$200</p>
+                   <a href="#" class="agregar-carrito btn-3" data-id="10">Agregar al carrito</a>
+                </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product">
+                <img src="images/images/ph3.png" alt="">
+                <div class="product-txt">
+                   <h3>Elisyum</h3>
+                   <p>Calidad premium</p>
+                   <p class="precio">$200</p>
+                   <a href="#" class="agregar-carrito btn-3" data-id="11">Agregar al carrito</a>
+                </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="product">
+                <img src="images/images/ph4.png" alt="">
+                <div class="product-txt">
+                   <h3>Elisyum</h3>
+                   <p>Calidad premium</p>
+                   <p class="precio">$200</p>
+                   <a href="#" class="agregar-carrito btn-3" data-id="12">Agregar al carrito</a>
+                </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+
+    </section>
+
+   <footer class="footer container">
+
+         <div class="link">
+
+           <h3>VISION</h3>
+
+            <ul>
+                <li><a href="#">Crear una página confiable donde las personas puedan comprar computadoras a buen precio y con los componentes que realmente necesitan.</a></li>
+               
+            </ul>
+         </div>
+         <div class="link">
+
+            <h3>MISION</h3>
+ 
+             <ul>
+                 <li><a href="#">Ofrecer una forma fácil y clara de armar y comprar computadoras en línea, ayudando a los usuarios a elegir lo que mejor se adapta a ellos, con un diseño práctico y accesible para todos.</a></li>
+               
+             </ul>
+          </div>
+          <div class="link">
+
+            <h3>CONTACTANOS</h3>
+ 
+             <ul>
+                 <li><a href="https://www.facebook.com/?locale=es_LA">INSTAGRAM</a></li>
+                 <li><a href="https://www.facebook.com/?locale=es_LA">FACEBOOK</a></li>
+                 <li><a href="https://www.messenger.com/?locale=es_ES">MESSENGER</a></li>
+                 <li><a href="#">+52 352 563 3232</a></li>
+             </ul>
+          </div>
+          
+          <div class="link">
+
+            <h3>2025© DERECHOS RESERVDADOS</h3>
+ 
+            <p>PCBUILD,INC TODOS LOS DERECHOS RESERVDADOS </p>
+          </div>
+
+   </footer>
+
+ 
+   <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
